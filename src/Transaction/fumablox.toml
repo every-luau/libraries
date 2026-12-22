@@ -1,0 +1,10 @@
+title = "Transaction"
+description = "Transaction sells developer products, passes, subscriptions and Roblox Plus, and gives rewards for ads, with the server deciding everything."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

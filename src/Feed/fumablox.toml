@@ -1,0 +1,10 @@
+title = "Feed"
+description = "Feed tells how much fun each player has and who is about to leave, and ranks modes, maps or quests by what each player enjoys."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

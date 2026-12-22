@@ -1,6 +1,6 @@
 title = "Template"
 description = ""
-gitRepoUrl = "https://github.com/every-luau/every"
+gitRepoUrl = "https://github.com/every-luau/libraries"
 gitSourceBranch = "main"
 
 code = ["src"]

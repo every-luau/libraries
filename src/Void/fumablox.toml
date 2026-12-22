@@ -1,0 +1,10 @@
+title = "Void"
+description = "Void keeps track of things to clean up, and cleans them all at once."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

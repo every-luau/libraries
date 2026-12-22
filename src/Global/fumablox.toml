@@ -1,0 +1,10 @@
+title = "Global"
+description = "Global picks one server of the game to lead each role, hands the role over when it closes or crashes, and lists every server."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

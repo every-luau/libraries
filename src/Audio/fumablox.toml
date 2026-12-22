@@ -1,0 +1,15 @@
+title = "Audio"
+description = "Audio plays sounds in 2D or 3D with the audio objects of Roblox, with volume groups, fades and zones."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true
+
+# the pages of the site after the first, in order: a file of src and its title
+[pages]
+"sound.luau" = "AudioClip"
+"zone.luau" = "AudioZone"

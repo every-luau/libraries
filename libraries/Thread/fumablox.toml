@@ -1,9 +1,0 @@
-title = "Thread"
-description = "Thread runs callbacks on a recycled thread instead of creating a new one per call."
-gitRepoUrl = "https://github.com/every-luau/every"
-gitSourceBranch = "main"
-
-code = ["src"]
-projectFile = "default.project.json"
-inferUndocumented = false
-robloxLinks = true

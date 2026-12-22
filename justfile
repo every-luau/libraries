@@ -6,7 +6,7 @@ script := "lune run scripts/lib"
 default:
     @just --list --unsorted
 
-# Scaffold libraries/<Name> from the template (keeps existing non-empty files)
+# Scaffold src/<Name> from the template (keeps existing non-empty files)
 new name:
     {{script}} new {{name}}
 
@@ -38,10 +38,10 @@ test-all:
 docs lib:
     {{script}} run {{lib}} npx --yes @metricsrb/fumablox@1 check
 
-# Generate every library's docs and run the site locally (the site repo is cloned next to libraries/).
+# Generate every library's docs and run the site locally (the site repo is cloned next to this one, in ../every-luau.github.io).
 # The gh token keeps the generator above the 60 GitHub API calls an hour it gets without one.
 site:
-    cd *.github.io; if (Get-Command gh -ErrorAction SilentlyContinue) { $env:GH_TOKEN = gh auth token }; npm run generate -- ../libraries; npm run dev
+    cd ../every-luau.github.io; if (Get-Command gh -ErrorAction SilentlyContinue) { $env:GH_TOKEN = gh auth token }; npm run generate -- ../libraries/src; npm run dev
 
 # Show what ember would publish, without uploading
 dry-run lib:

@@ -1,0 +1,10 @@
+title = "Gradient"
+description = "Gradient animates UIGradients, with ready presets for text, frames and strokes."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

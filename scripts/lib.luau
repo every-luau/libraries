@@ -17,7 +17,7 @@ local function libDir(lib: string?): string
 	if not lib or lib == "" then
 		fail("missing library name")
 	end
-	local dir = if lib == "template" then "template" else `libraries/{lib}`
+	local dir = if lib == "template" then "template" else `src/{lib}`
 	if not fs.isDir(dir) then
 		fail(`no directory {dir}`)
 	end
@@ -80,9 +80,9 @@ end
 
 local function libraries(): { string }
 	local dirs = {}
-	for _, name in fs.readDir("libraries") do
-		if fs.isFile(`libraries/{name}/ember.toml`) then
-			table.insert(dirs, `libraries/{name}`)
+	for _, name in fs.readDir("src") do
+		if fs.isFile(`src/{name}/ember.toml`) then
+			table.insert(dirs, `src/{name}`)
 		end
 	end
 	table.sort(dirs)
@@ -153,7 +153,7 @@ function commands.new(name: string?)
 		fail("expected a PascalCase library name, e.g. `just new Signal`")
 	end
 	local kebab = string.lower((string.gsub(name :: string, "(%l)(%u)", "%1-%2")))
-	local dir = `libraries/{name}`
+	local dir = `src/{name}`
 	copyTemplate("template", dir, function(content)
 		-- Keeps whatever scope the template uses, only the package name changes (every
 		-- library shares the monorepo's repository).

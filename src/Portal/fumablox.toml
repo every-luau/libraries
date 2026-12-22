@@ -1,0 +1,10 @@
+title = "Portal"
+description = "Portal sends players between the places and the servers of a game, with retries, checked data, reserved servers and a list of every server."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

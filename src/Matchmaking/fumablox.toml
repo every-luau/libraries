@@ -1,0 +1,10 @@
+title = "Matchmaking"
+description = "Matchmaking puts players of every server in a queue, makes fair teams by rating, and sends each match to a server of its own."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

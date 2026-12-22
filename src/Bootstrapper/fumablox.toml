@@ -1,0 +1,10 @@
+title = "Bootstrapper"
+description = "Bootstrapper requires the modules of a game, inits them in order, then starts them all."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

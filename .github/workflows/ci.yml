@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 
 jobs:
-  # Every library with code (libraries/<Name>/src/init.luau), as a JSON array for the
+  # Every library with code (src/<Name>/src/init.luau), as a JSON array for the
   # matrices below. Scaffolded libraries without code yet are left out.
   libraries:
     runs-on: ubuntu-latest
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - id: list
-        run: echo "list=$(ls libraries/*/src/init.luau | cut -d/ -f2 | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
+        run: echo "list=$(ls src/*/src/init.luau | cut -d/ -f2 | jq -Rnc '[inputs]')" >> "$GITHUB_OUTPUT"
 
   test:
     needs: libraries
@@ -28,7 +28,7 @@ jobs:
         library: ${{ fromJson(needs.libraries.outputs.list) }}
     defaults:
       run:
-        working-directory: libraries/${{ matrix.library }}
+        working-directory: src/${{ matrix.library }}
     steps:
       - uses: actions/checkout@v4
 
@@ -70,7 +70,7 @@ jobs:
         library: ${{ fromJson(needs.libraries.outputs.list) }}
     defaults:
       run:
-        working-directory: libraries/${{ matrix.library }}
+        working-directory: src/${{ matrix.library }}
     steps:
       - uses: actions/checkout@v4
 

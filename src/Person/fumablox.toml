@@ -1,0 +1,10 @@
+title = "Person"
+description = "Person takes a player as a Player, a User or a UserId, and tells who it is."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

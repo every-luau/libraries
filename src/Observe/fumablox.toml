@@ -1,0 +1,10 @@
+title = "Observe"
+description = "Observe hands out a Brio for every player, character, instance, tag or value, now and later."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

@@ -1,0 +1,10 @@
+title = "Chat"
+description = "Chat adds tags with gradients, commands, channels, system messages and mutes to the TextChatService chat."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

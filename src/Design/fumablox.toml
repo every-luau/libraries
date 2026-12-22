@@ -1,0 +1,10 @@
+title = "Design"
+description = "Design builds reactive UI out of props, with streams, atoms, special keys, actions, control flow, keyed lists, springs and tweens."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

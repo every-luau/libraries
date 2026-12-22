@@ -1,0 +1,22 @@
+[package]
+name = "every/shake"
+version = "0.0.1"
+description = "Shake shakes the camera with smooth noise, from presets or your own settings, and never makes it drift."
+authors = []
+repository = "every-luau/libraries"
+license = "MIT"
+
+[target]
+environment = "shared"
+main = "src/init.luau"
+includes = ["src", "default.project.json", "README.md", "LICENSE"]
+
+[dependencies]
+Signal = { name = "every/signal", version = "^0.0.1" }
+
+[tools]
+lest = "lest-luau/lest@0.6.0"
+rojo = "rojo-rbx/rojo@7.7.0"
+
+[scripts]
+test = "lest"

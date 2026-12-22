@@ -1,0 +1,22 @@
+[package]
+name = "every/format"
+version = "0.0.1"
+description = "Format writes numbers and times in the language of each player, from 1.5K and 22nd to 3:05 and 5 minutes ago."
+authors = []
+repository = "every-luau/libraries"
+license = "MIT"
+
+[target]
+environment = "shared"
+main = "src/init.luau"
+includes = ["src", "default.project.json", "README.md", "LICENSE"]
+
+[dependencies]
+# Signal = { name = "every/signal", version = "^0.0.1" }
+
+[tools]
+lest = "lest-luau/lest@0.6.0"
+rojo = "rojo-rbx/rojo@7.7.0"
+
+[scripts]
+test = "lest"

@@ -3,7 +3,7 @@ name = "every/template"
 version = "0.0.1"
 description = ""
 authors = []
-repository = "every-luau/every"
+repository = "every-luau/libraries"
 license = "MIT"
 
 [target]

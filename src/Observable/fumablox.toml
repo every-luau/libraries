@@ -1,0 +1,10 @@
+title = "Observable"
+description = "Observable follows a set of things that come and go, and hands out a Brio for each while it is there."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

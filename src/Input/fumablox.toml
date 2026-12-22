@@ -1,0 +1,10 @@
+title = "Input"
+description = "Input turns keys, mouse buttons and gamepad buttons into actions, with chords like Ctrl+C, keys pressed together, sequences, double taps, holds and taps."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

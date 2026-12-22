@@ -1,0 +1,10 @@
+title = "Signal"
+description = "Signal is a yield-safe signal whose handlers run on a recycled thread."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

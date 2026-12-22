@@ -1,0 +1,10 @@
+title = "Region"
+description = "Region is a box that reports what enters and leaves it, every frame, without physics queries."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

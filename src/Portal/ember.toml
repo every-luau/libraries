@@ -1,0 +1,23 @@
+[package]
+name = "every/portal"
+version = "0.0.1"
+description = "Portal sends players between the places and the servers of a game, with retries, checked data, reserved servers and a list of every server."
+authors = []
+repository = "every-luau/libraries"
+license = "MIT"
+
+[target]
+environment = "shared"
+main = "src/init.luau"
+includes = ["src", "default.project.json", "README.md", "LICENSE"]
+
+[dependencies]
+Future = { name = "every/future", version = "^0.0.1" }
+Person = { name = "every/person", version = "^0.0.1" }
+
+[tools]
+lest = "lest-luau/lest@0.6.0"
+rojo = "rojo-rbx/rojo@7.7.0"
+
+[scripts]
+test = "lest"

@@ -1,0 +1,10 @@
+title = "Placement"
+description = "Placement lets players place objects on a surface with the mouse, touch or a gamepad, on a grid or freely, with a preview on the client and the same check on the server."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true

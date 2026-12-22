@@ -1,0 +1,10 @@
+title = "Format"
+description = "Format writes numbers and times in the language of each player, from 1.5K and 22nd to 3:05 and 5 minutes ago."
+gitRepoUrl = "https://github.com/every-luau/libraries"
+gitSourceBranch = "main"
+
+code = ["src"]
+projectFile = "default.project.json"
+# Only document what has a Moonwave comment; inference picks up internals like `task`.
+inferUndocumented = false
+robloxLinks = true
